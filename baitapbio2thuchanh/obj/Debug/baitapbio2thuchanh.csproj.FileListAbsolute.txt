@@ -1,0 +1,12 @@
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.Properties.Resources.resources
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.exe.config
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.exe
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\bin\Debug\baitapbio2thuchanh.pdb
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.exe
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.pdb
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.Form1.resources
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.Form2.resources
+C:\Users\Administrator\source\repos\baitapbuoi2\baitapbio2thuchanh\obj\Debug\baitapbio2thuchanh.Form3.resources
